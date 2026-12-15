@@ -13,10 +13,19 @@
     />
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M6HL96HL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+    
  <style>
       .swiper {
         /* 画面サイズ横を600px以下にしない */
-        min-width: 600px;
+       
         /* 画面サイズ縦を500px以上にしない */
 
         max-height: 500px;
@@ -44,7 +53,21 @@
         z-index: 2;
         font-family: "Ms Madi", cursive;
       }
+      @media screen and (max-width: 600px) {   .slider-text {left: 52%; font-size: 20px; top: 67%; font-weight: bold;}  body {     font-size: 14px;   } }
+
+    #mainvisual {
+    margin-bottom: 80px;
+    }
+ 
+    #mainvisual img {
+    width: 100%;
+    max-width: 1920px;
+    height: 400px;
+    object-fit: cover;  /* 縦横比を保ったまま切り抜き */
+    }
+
     </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
   <header class="site-header">
@@ -66,17 +89,19 @@
       <div class="swiper">
         <div class="slider-text">  働く女性や子育てに頑張るママに<br>
           ファッションをご提案します。</div>
+          
 
+          
         <!-- Additional required wrapper -->
         <div class="swiper-wrapper">
           <!-- Slides -->
           <div class="swiper-slide">
-            <a href="item1.html">
+            <a href="main1.html">
             <img class="swiper_img" src="images/psomain.jpg" alt="" />
           </a>
           </div>
           <div class="swiper-slide">
-            <a href="item5.html">
+            <a href="main2.html">
             <img class="swiper_img" src="images/nollysmain.jpg" alt="" />
           </a>
           </div>
@@ -93,6 +118,7 @@
       </div>
 
     </div>
+  
   <main>
  
 
@@ -194,7 +220,7 @@
     <p>&copy; 2026 Select Shop. All Rights Reserved.</p>
   </footer>
 </body>
-<!-- JavaScript -->
+  <!-- JavaScript -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous.min.js"></script>
   <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
 
