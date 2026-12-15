@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ホーム | オンラインショップ</title>
+  <link rel="stylesheet" href="css/style.css">
+
+      <!-- sliderで追加 -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+    
+ <style>
+      .swiper {
+        /* 画面サイズ横を600px以下にしない */
+       
+        /* 画面サイズ縦を500px以上にしない */
+
+        max-height: 500px;
+      }
+
+      .swiper_img {
+        /* swiper_img要素の幅を親要素に対して100%に設定します。 */
+        width: 100%;
+      }
+
+      .swiper {
+        position: relative; /* 親要素に相対位置を指定 */
+      }
+
+      .slider-text {
+        position: absolute; /* テキスト要素に絶対位置を指定 */
+        top: 70%; /* 上端を親要素の中央に合わせる */
+        left: 18%; /* 左端を親要素の中央に合わせる */
+        transform: translate(
+          -50%,
+          -50%
+        ); /* テキストを中央に配置するためのトランスフォーム */
+        font-size: 30px;
+        color: rgb(0, 0, 0);
+        z-index: 2;
+        font-family: "Ms Madi", cursive;
+      }
+      @media screen and (max-width: 600px) {   .slider-text {left: 52%; font-size: 20px; top: 67%; font-weight: bold;}  body {     font-size: 14px;   } }
+
+    #mainvisual {
+    margin-bottom: 80px;
+    }
+ 
+    #mainvisual img {
+    width: 100%;
+    max-width: 1920px;
+    height: 400px;
+    object-fit: cover;  /* 縦横比を保ったまま切り抜き */
+    }
+
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner header-inner-center">
+      <a href="index.html">
+        <img class="site-logo" src="images/icon.png" alt="ショップロゴ">
+      </a>
+      <nav class="global-nav" aria-label="カテゴリーナビゲーション">
+        <ul class="global-nav-list">
+          <li><a class="global-nav-link" href="category-tops.html">トップス</a></li>
+          <li><a class="global-nav-link" href="category-onepiece.html">ワンピース</a></li>
+          <li><a class="global-nav-link" href="category-pants.html">パンツ</a></li>
+          <li><a class="global-nav-link" href="category-golfgoods.html">ゴルフグッズ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+      <!-- Slider main container -->
+      <div class="swiper">
+        <div class="slider-text">  働く女性や子育てに頑張るママに<br>
+          ファッションをご提案します。</div>
+          
+
+          
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+          <!-- Slides -->
+          <div class="swiper-slide">
+            <a href="main1.html">
+            <img class="swiper_img" src="images/psomain.jpg" alt="" />
+          </a>
+          </div>
+          <div class="swiper-slide">
+            <a href="main2.html">
+            <img class="swiper_img" src="images/nollysmain.jpg" alt="" />
+          </a>
+          </div>
+        </div>
+        <!-- If we need pagination -->
+        <div class="swiper-pagination"></div>
+
+        <!-- If we need navigation buttons -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+
+        <!-- If we need scrollbar -->
+        <div class="swiper-scrollbar"></div>
+      </div>
+
+    </div>
+  
+  <main>
+ 
+
+    <!-- ABOUTセクション -->
+    <section class="about-section">
+      <div class="container">
+        <h2 class="section-heading">ABOUT</h2>
+        <p class="about-lead">
+          元楽天で働いていたわたしの<br>
+          おすすめ通販アパレルグッズを紹介します。
+        </p>
+        <p class="about-text">
+          【動物園ファッション】抱っこの汚れも洗えるトップスなら気分が上がる！<br>
+          「ウエストゴムワンピース」デスクワークの日の通勤服<br>
+          [callaway]S-YARDドライバー<br>
+          いつものアイテムに１つ組み合わせるだけでテンションアップする、ファッションやゴルフグッズをご提案します。
+        </p>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <a class="product-card-link" href="item1.html">
+              <img class="product-card-image" src="images/pso1.png" alt="[中古]Paul Smithリボン付きオレンジ半袖ニット">
+              <h3 class="product-card-title">[中古]Paul Smithリボン付きオレンジ半袖ニット</h3>
+              <p class="product-card-price">1300円（税込）</p>
+            </a>
+          </article>
+          <article class="product-card">
+            <a class="product-card-link" href="item2.html">
+              <img class="product-card-image" src="images/iena1.png" alt="[中古]IENAウエストゴムワンピース">
+              <h3 class="product-card-title">[中古]IENAウエストゴムワンピース</h3>
+              <p class="product-card-price">800円（税込）</p>
+            </a>
+          </article>
+          <article class="product-card">
+            <a class="product-card-link" href="item3.html">
+              <img class="product-card-image" src="images/golfd1.png" alt="[中古]callaway S-YARDドライバー">
+              <h3 class="product-card-title">[中古]callaway S-YARDドライバー</h3>
+              <p class="product-card-price">2800円（税込）</p>
+            </a>
+          </article>
+          <article class="product-card">
+            <a class="product-card-link" href="item4.html">
+              <img class="product-card-image" src="images/psb1.png" alt="[中古]Paul Smithポロニット">
+              <h3 class="product-card-title">[中古]Paul Smithポロニット</h3>
+              <p class="product-card-price">800円（税込）</p>
+            </a>
+          </article>
+          <article class="product-card">
+            <a class="product-card-link" href="item5.html">
+              <img class="product-card-image" src="images/nollys1.png" alt="[中古]NOLLEY’Sウエストゴムパンツ">
+              <h3 class="product-card-title">[中古]NOLLEY’Sウエストゴムパンツ</h3>
+              <p class="product-card-price">800円（税込）</p>
+            </a>
+          </article>
+          <article class="product-card">
+            <a class="product-card-link" href="item6.html">
+              <img class="product-card-image" src="images/golfi1.png" alt="[中古]callaway6番アイアン">
+              <h3 class="product-card-title">[中古]callaway6番アイアン</h3>
+              <p class="product-card-price">1800円（税込）</p>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- お悩み訴求セクション -->
+    <section class="problem-section">
+      <div class="container">
+        <h2 class="problem-title">いつものコーディネートがマンネリ化していませんか？</h2>
+        <ul class="problem-list">
+          <li>・黒い服ばかり着がち</li>
+          <li>・いつも無難な服ばかり選んでしまう</li>
+          <li>・可愛い服がわからない</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SERVICE・実績セクション -->
+    <section class="service-section">
+      <div class="container">
+        <h2 class="section-heading">SERVICE</h2>
+        <p class="service-lead">
+          脱マンネリをサポート。<br>
+          手持ちの服に組み合わせて<br>
+          気分が上がるアイテムを見つけて
+        </p>
+        <p class="service-note">購入からお届けまで、スムーズという声が届いています。</p>
+
+        <div class="achievement-box">
+          <p class="achievement-number">100件</p>
+          <p class="achievement-label">良い評価</p>
+          <p class="achievement-date">※2026年12月時点</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Select Shop. All Rights Reserved.</p>
+  </footer>
+</body>
+  <!-- JavaScript -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous.min.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+  <script>
+    new LuminousGallery(document.querySelectorAll(".grid-gallery"));
+    AOS.init();
+  </script>
+
+  <script>
+    const swiper = new Swiper(".swiper", {
+      // Optional parameters
+      direction: "horizontal",
+      loop: true,
+
+      // If we need pagination
+      pagination: {
+        el: ".swiper-pagination",
+      },
+
+      // Navigation arrows
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+
+      // And if we need scrollbar
+      scrollbar: {
+        el: ".swiper-scrollbar",
+      },
+    });
+  </script>
+</html>
