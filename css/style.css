@@ -1,0 +1,520 @@
+@charset "UTF-8";
+
+/* 共通部分
+------------------------------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  color: #111111;
+  background-color: #ffffff;
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.3s;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-heading {
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.primary-button {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  margin: 32px auto 0;
+  padding: 14px 24px;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 30px;
+}
+
+/* ヘッダー（TOPページ用：中央揃え / 下層ページ用：左ロゴ＋右ナビ）
+------------------------------- */
+.site-header {
+  border-bottom: 1px solid #666666;
+  background-color: #ffffff;
+}
+
+.header-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px 20px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.header-inner-center {
+  flex-direction: column;
+  align-items: center;
+}
+
+.site-logo {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.global-nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+
+.global-nav-link {
+  font-size: 13px;
+  font-weight: bold;
+  color: #111111;
+}
+
+/* パンくずリスト
+------------------------------- */
+.breadcrumb {
+  background-color: #efefef;
+  padding: 8px 0;
+}
+
+.breadcrumb-list {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: #555555;
+}
+
+/* メインビジュアル（TOP.png スライド1）
+------------------------------- */
+.hero-banner {
+  background-color: #d9d9d9;
+  padding: 64px 20px;
+}
+
+.hero-banner-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.hero-catchcopy {
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1.5;
+  color: #111111;
+}
+
+.slide-arrow {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000000;
+  padding: 8px;
+}
+
+/* メインビジュアル（main2.png スライド2）
+------------------------------- */
+.feature-hero {
+  padding: 40px 0 64px;
+}
+
+.feature-title {
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1.5;
+  padding-left: 16px;
+  border-left: 6px solid #8c8c38;
+  margin-bottom: 32px;
+}
+
+.feature-slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.feature-main-media {
+  width: 100%;
+  max-width: 780px;
+}
+
+.feature-main-image {
+  width: 100%;
+  aspect-ratio: 10 / 9;
+  object-fit: cover;
+  background-color: #d9d9d9;
+}
+
+.feature-sub-images {
+  max-width: 780px;
+  margin: 24px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.feature-sub-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background-color: #d9d9d9;
+}
+
+.feature-description {
+  max-width: 780px;
+  margin: 20px auto 0;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #222222;
+}
+
+/* 各セクション（TOPページ：ABOUT / お悩み / SERVICE / 実績）
+------------------------------- */
+.about-section {
+  padding: 64px 0;
+}
+
+.about-lead {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.about-text {
+  max-width: 680px;
+  margin: 0 auto 48px;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 2;
+}
+
+.problem-section {
+  background-color: #d9d9d9;
+  padding: 48px 20px;
+}
+
+.problem-title {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.problem-list {
+  max-width: 520px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.service-section {
+  padding: 64px 0 80px;
+  text-align: center;
+}
+
+.service-lead {
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 2;
+  margin-bottom: 28px;
+}
+
+.service-note {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 64px;
+}
+
+.achievement-number {
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.achievement-label {
+  margin-top: 16px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.achievement-date {
+  margin-top: 32px;
+  font-size: 12px;
+  text-align: right;
+  color: #333333;
+}
+
+/* メインコンテンツ（カテゴリー・詳細ページ共通余白）
+------------------------------- */
+.main-content {
+  padding: 40px 0 80px;
+}
+
+/* カテゴリーページ・TOP商品一覧グリッド
+------------------------------- */
+.product-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.product-card-link {
+  display: block;
+}
+
+.product-card-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background-color: #d9d9d9;
+}
+
+.product-card-title {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.5;
+  color: #111111;
+}
+
+.product-card-price {
+  margin-top: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: right;
+  color: #111111;
+}
+
+/* 商品詳細ページ
+------------------------------- */
+.item-detail {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.item-main-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background-color: #d9d9d9;
+}
+
+.item-sub-images {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.item-sub-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background-color: #d9d9d9;
+}
+
+.item-title {
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1.5;
+  color: #111111;
+}
+
+.item-price-box {
+  margin-top: 28px;
+}
+
+.item-price {
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1.2;
+  color: #111111;
+}
+
+.item-tax {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #333333;
+}
+
+.item-status-soldout {
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #e60012;
+}
+
+.purchase-button {
+  display: block;
+  width: 100%;
+  margin-top: 16px;
+  padding: 14px 20px;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 30px;
+}
+
+.item-spec-group {
+  margin-top: 28px;
+}
+
+.item-spec-heading {
+  font-size: 16px;
+  font-weight: bold;
+  color: #111111;
+}
+
+.item-spec-text {
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #222222;
+}
+
+/* フッター
+------------------------------- */
+.site-footer {
+  border-top: 1px solid #dddddd;
+  padding: 24px 20px;
+  text-align: center;
+  font-size: 12px;
+  color: #666666;
+}
+
+/* PC表示
+------------------------------- */
+@media (min-width: 800px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: flex-end;
+    padding: 20px 20px 10px;
+    gap: 120px;
+  }
+
+  /* TOP・特集スライド用の中央ロゴヘッダー */
+  .header-inner-center {
+    flex-direction: column;
+    align-items: center;
+    padding: 16px 20px 10px;
+    gap: 12px;
+  }
+
+  .site-logo {
+    width: 96px;
+    height: 96px;
+  }
+
+  .global-nav-list {
+    gap: 40px;
+  }
+
+  .hero-banner {
+    padding: 96px 24px;
+  }
+
+  .hero-catchcopy {
+    font-size: 40px;
+  }
+
+  .slide-arrow {
+    font-size: 32px;
+  }
+
+  .feature-title {
+    font-size: 32px;
+  }
+
+  .section-heading {
+    font-size: 30px;
+  }
+
+  .about-lead,
+  .service-lead {
+    font-size: 24px;
+  }
+
+  .problem-title {
+    font-size: 24px;
+  }
+
+  .achievement-number {
+    font-size: 48px;
+  }
+
+  .main-content {
+    padding: 64px 0 100px;
+  }
+
+  /* 3列グリッド */
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 32px;
+  }
+
+  /* 商品詳細ページ：左右2カラム */
+  .item-detail {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+  }
+
+  .item-title {
+    font-size: 28px;
+  }
+
+  .item-price {
+    font-size: 26px;
+  }
+}
